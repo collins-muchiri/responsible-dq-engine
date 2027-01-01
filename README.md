@@ -253,3 +253,9 @@ references.
 ## Licence
 
 [MIT](LICENSE): Copyright (c) 2026 Muchiri Collins Kamama
+
+## Research and validation evidence
+
+- [Evidence-led case study](docs/EVIDENCE_CASE_STUDY.md): Executed actual engine on synthetic fixtures (v0.1.0).
+- [Reproducible experiment](docs/evidence_experiment.py) and [improvement register](docs/improvement_register.csv).
+- Results are bounded to the documented experiment; production impact is not claimed.
