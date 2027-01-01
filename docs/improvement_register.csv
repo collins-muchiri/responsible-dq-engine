@@ -1,0 +1,4 @@
+id,indicator,baseline_date,baseline,proposed_target,next_action,status,commit_sha,retest_date,observed_retest,delta,reviewer,evidence_link
+"DQ-01","High-risk gate exit","2027-01-01","1 (actual CLI)","1 for all critical-seeded fixtures","Add regression fixtures","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"DQ-02","Rule-level recall","2027-01-01","Not measured","Agree threshold with data steward","Label independent corpus","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"DQ-03","Median review minutes per 100 rows","2027-01-01","Not measured","Compare matched manual vs tool batches","Time and record review sessions","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
