@@ -7,7 +7,7 @@ name = "rdqe"
 version = "0.1.0"
 description = "Responsible Data Quality Engine: audit ODK/KoboToolbox survey exports and form definitions for data quality failures and Kenya DPA 2019 / GDPR privacy risks, with costed remediation."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
     { name = "Muchiri Collins Kamama", email = "kamamamuchiri@yahoo.com" },
@@ -30,7 +30,7 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Scientific/Engineering :: Information Analysis",
